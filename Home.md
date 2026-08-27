@@ -27,7 +27,7 @@ Core components must function without JavaScript. Structure and CSS define behav
 Core components do not use classes for structure or layout. Classes may appear in department content, but never inside Template Lite components.
 
 ### **Custom Tags**  
-Structural components are defined using custom HTML tags (e.g., `<cagov-header>`). This ensures clarity, portability, and predictable CSS targeting.
+Structural components are defined using custom HTML tags (e.g., `<catmplt-header>`). This ensures clarity, portability, and predictable CSS targeting.
 
 ### **No IDs**  
 IDs are prohibited in core components due to uniqueness constraints and implied JS behavior.
