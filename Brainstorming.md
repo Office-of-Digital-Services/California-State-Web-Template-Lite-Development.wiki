@@ -5,5 +5,8 @@
 - Any compatibility elements (vendor tags, etc) will be stored in a separate flat compatibility file that is brought in via JavaScript Polyfill
 
 ## CSS media query syntax backward compatibility
-Should be handled by flat css builder
+- Should be handled by flat css builder
+
+## CSS hacks and old browser support
+- Will ge handled in backsupport.css per compoent and will be part of the library
 
