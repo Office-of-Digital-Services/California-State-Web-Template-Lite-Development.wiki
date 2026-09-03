@@ -8,5 +8,7 @@
 - Should be handled by flat css builder
 
 ## CSS hacks and old browser support
-- Will be handled in backsupport.css per compoent and will be part of the library
+- Will be handled in backsupport.css per component and will be part of the library
+
+
 
