@@ -40,5 +40,16 @@ I’m refining that wording so it reads more clearly and professionally for the 
 - Recreates functionality that already exists elsewhere
 
 
+Here’s a cleaner version:
+
+## Assumption
+
+Most users in the state are still using Bootstrap.
+- For now, we will ship with the Bootstrap grid until the design system is fully established.
+- This grid is optional and not required for use.
+
+If you want, I can also make it sound more formal, more concise, or more stakeholder-friendly.
+
+
 
 
