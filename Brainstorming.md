@@ -1,4 +1,4 @@
-##9/3/26
+## 9/3/26
 - tag prefix `<catmplt`
 
 ## CSS should use modern structures
@@ -53,7 +53,8 @@ If you want, I can also make it sound more formal, more concise, or more stakeho
 
 Call it "State Web Template Lite Grid System"
 
-##9/24/26
+## 9/24/26
+
 We need Survey/Research
 - What are the issues for developers to run and implement current state template?
 - Create user group and ask them to start website using state template and observe their struggles.
