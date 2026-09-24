@@ -1,3 +1,4 @@
+##9/3/26
 - tag prefix `<catmplt`
 
 ## CSS should use modern structures
@@ -51,6 +52,27 @@ Most users in the state are still using Bootstrap.
 If you want, I can also make it sound more formal, more concise, or more stakeholder-friendly.
 
 Call it "State Web Template Lite Grid System"
+
+##9/24/26
+We need Survey/Research
+- What are the issues for developers to run and implement current state template?
+- Create user group and ask them to start website using state template and observe their struggles.
+- We are not building v7 or design system.
+- Should we bring in other devs without rising questions what it this for is this new design system?
+
+Actions:
+- Contact specific devs you know
+- Workshop (developing a landing page from Figma prototype from scratch using state template). Document their struggles
+- Use lessons and try to fix them and address them in Lite
+
+Ca.gov scope only
+- Make Lite is Scoped for ca.gov to use Lite components
+
+What we should be avoiding?
+- Stay within ca.gov proof of concept, do not make it sky is the limit
+- This is no more than State Template (this is the limit)
+
+
 
 
 
