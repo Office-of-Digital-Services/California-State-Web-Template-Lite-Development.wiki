@@ -1,30 +1,30 @@
 ## 9/3/26
 - tag prefix `<catmplt`
 
-## CSS should use modern structures
+### CSS should use modern structures
 
 - Any compatibility elements (vendor tags, etc) will be stored in a separate flat compatibility file that is brought in via JavaScript Polyfill
 
-## CSS media query syntax backward compatibility
+### CSS media query syntax backward compatibility
 - Should be handled by flat css builder
 
-## CSS hacks and old browser support
+### CSS hacks and old browser support
 - Will be handled in backsupport.css per component and will be part of the library
 
 I’m refining that wording so it reads more clearly and professionally for the project docs.
 
-## Grid strategy
+### Grid strategy
 
 - The current Lite implementation uses Bootstrap’s grid system.
 - This is convenient because it is familiar, fast for prototyping, and already aligned with the State Template breakpoints.
 - However, it also brings drawbacks: it still depends on Bootstrap, adds extra weight, and does not fully match the rest of the TAC CSS approach.
 
-### Pros
+#### Pros
 - Convenient and familiar
 - Fast for page prototyping
 - Compatible with the current State Template breakpoints
 
-### Cons
+#### Cons
 - Still relies on Bootstrap and is relatively large
 - Inconsistent with the rest of the TAC CSS system
 
@@ -32,18 +32,18 @@ I’m refining that wording so it reads more clearly and professionally for the 
 - A custom grid would be smaller and more consistent with TAC methodology.
 - The tradeoff is that it is less tested and would require rebuilding functionality that already exists in Bootstrap.
 
-### Pros
+#### Pros
 - Smaller footprint
 - More consistent with TAC design and CSS conventions
 
-### Cons
+#### Cons
 - Not yet proven or fully tested
 - Recreates functionality that already exists elsewhere
 
 
 Here’s a cleaner version:
 
-## Assumption
+### Assumption
 
 Most users in the state are still using Bootstrap.
 - For now, we will ship with the Bootstrap grid until the design system is fully established.
@@ -55,23 +55,25 @@ Call it "State Web Template Lite Grid System"
 
 ## 9/24/26
 
-We need Survey/Research
-- What are the issues for developers to run and implement current state template?
-- Create user group and ask them to start website using state template and observe their struggles.
-- We are not building v7 or design system.
-- Should we bring in other devs without rising questions what it this for is this new design system?
+### Survey / Research
+- Identify the main issues developers face when setting up and implementing the current State Template.
+- Create a small user group and ask them to build a website using the State Template, then observe where they struggle.
+- This is not a v7 initiative and not a new design system. We should be careful not to suggest otherwise.
+- Before bringing in additional developers, we should consider whether doing so raises questions about the purpose of the effort and whether it is a new design system.
 
-Actions:
-- Contact specific devs you know
-- Workshop (developing a landing page from Figma prototype from scratch using state template). Document their struggles
-- Use lessons and try to fix them and address them in Lite
+### Actions
+- Contact specific developers we already know.
+- Hold a workshop where participants create a landing page from a Figma prototype using the State Template from scratch, and document the problems they encounter.
+- Use those findings to improve the experience and address the gaps in Lite.
 
-Ca.gov scope only
-- Make Lite is Scoped for ca.gov to use Lite components
+### Scope
+- Keep the work limited to ca.gov.
+- Position Lite as a scoped, ca.gov-focused set of lightweight components built within the State Template framework.
 
-What we should be avoiding?
-- Stay within ca.gov proof of concept, do not make it sky is the limit
-- This is no more than State Template (this is the limit)
+### What to avoid
+- Stay within the ca.gov proof-of-concept scope; do not expand beyond that.
+- Do not treat this as a broad or unlimited initiative.
+- Keep the effort clearly bounded as part of the State Template, not as a new design system or a larger platform.
 
 
 
