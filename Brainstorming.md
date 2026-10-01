@@ -100,6 +100,10 @@ If you already have a website and want to use components on their own, open the 
 We’ve found it helpful to show functional components together on a single page, so developers can inspect them and copy the code directly. Each component block can also include a link to its standalone version.
 
 
+### Wordpress theme support. 
+
+Perhaps we could build a custom theme with no additional dependencies, using our own Gutenberg blocks based on the Lite components in the codebase.
+
 
 
 
