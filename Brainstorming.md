@@ -95,6 +95,11 @@ Call it "State Web Template Lite Grid System"
 If you already have a website and want to use components on their own, open the `/components/` folder. It contains the HTML, CSS, and JavaScript files for each component. Add the files you need to your project, or browse the Components page and copy the relevant HTML, CSS, and JavaScript.
 
 
+### Components rendered in one single page in the fictional way
+
+We’ve found it helpful to show functional components together on a single page, so developers can inspect them and copy the code directly. Each component block can also include a link to its standalone version.
+
+
 
 
 
