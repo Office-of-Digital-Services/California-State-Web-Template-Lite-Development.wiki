@@ -107,7 +107,9 @@ We’ve found it helpful to show functional components together on a single page
 
 Perhaps we could build a custom theme with no additional dependencies, using our own Gutenberg blocks based on the Lite components in the codebase.
 
+### Boilerplate Ambitions
 
+Having a few boilerplate starter projects (React / 11ty / .Net) adds a lot of maintenence requirments, and confuses new users who are not familier with those frameworks. If we focus on the HTML starter project, and make sure we properly comment where the reuasable sections are (header / footer) we shouldn't need to make boilerplates.
 
 
 
