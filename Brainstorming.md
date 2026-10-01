@@ -76,6 +76,25 @@ Call it "State Web Template Lite Grid System"
 - Keep the effort clearly bounded as part of the State Template, not as a new design system or a larger platform.
 
 
+---
+## 10/01/2026
+
+### Some Lite website potential improvements based on State Template workshop 
+
+
+#### Create Get Started page with following instructions
+
+##### Customize current Website
+
+1. Clone or download this repository.
+2. Open `index.html` in your browser, then edit it to get started. The website’s stylesheets and JavaScript are already included.
+3. To update a page, add the HTML for the component you want to use. Find components in the repository’s `/components/` folder, or browse the Components page on the website and copy the component’s HTML.
+
+##### Use Components in Another Project
+
+If you already have a website and want to use components on their own, open the `/components/` folder. It contains the HTML, CSS, and JavaScript files for each component. Add the files you need to your project, or browse the Components page and copy the relevant HTML, CSS, and JavaScript.
+
+
 
 
 
