@@ -99,6 +99,9 @@ If you already have a website and want to use components on their own, open the 
 
 We’ve found it helpful to show functional components together on a single page, so developers can inspect them and copy the code directly. Each component block can also include a link to its standalone version.
 
+- A no-script approach is important for this type of use.
+- Code should be well organized and include clear, accurate HTML comments.
+
 
 ### Wordpress theme support. 
 
