@@ -119,8 +119,9 @@ Having a few boilerplate starter projects (React / 11ty / .Net) adds a lot of ma
 After implementing the workshop changes, organize a session to validate our assumptions and assess how well Lite is organized and how easy it is for developers to use when building prototypes and websites.
 
 ### Everything is subject to change.
-- Concern is that it's not production ready
+- Concern is that it's not production ready.
 - Create workshop and reserve right to pivot on solutions based on that workshop findings.
+- More dev eyes on our components and make sure we are going in right direction.
 
 
 
