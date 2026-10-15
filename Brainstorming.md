@@ -121,7 +121,7 @@ After implementing the workshop changes, organize a session to validate our assu
 ### Everything is subject to change.
 - Concern is that it's not production ready.
 - Create workshop and reserve right to pivot on solutions based on that workshop findings.
-- More dev eyes on our components and make sure we are going in right direction.
+- More dev eyes on our components, evaluate prototype, and make sure we are going in right direction.
 
 
 
