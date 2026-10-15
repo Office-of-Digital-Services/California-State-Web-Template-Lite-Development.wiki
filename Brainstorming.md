@@ -115,7 +115,8 @@ Having a few boilerplate starter projects (React / 11ty / .Net) adds a lot of ma
 ---
 ## 10/15/2026
 
-### After implementing the workshop changes, organize a session to validate our assumptions and assess how well Lite is organized and how easy it is for developers to use when building prototypes and websites.
+### Run new workshop after implementing UI improvements
+After implementing the workshop changes, organize a session to validate our assumptions and assess how well Lite is organized and how easy it is for developers to use when building prototypes and websites.
 
 
 
