@@ -119,10 +119,10 @@ Having a few boilerplate starter projects (React / 11ty / .Net) adds a lot of ma
 After implementing the workshop changes, organize a session to validate our assumptions and assess how well Lite is organized and how easy it is for developers to use when building prototypes and websites.
 
 ### Everything is subject to change.
-- Concern is that it's not production ready.
-- Create workshop and reserve right to pivot on solutions based on that workshop findings.
-- More dev eyes on our components, evaluate prototype, and make sure we are going in right direction.
-- Create working session where we evaluate each components together and edit it on the fly.
+- The main concern is that the current solution may not be production-ready.
+- Hold a workshop to review the findings and remain open to changing direction based on what we learn.
+- Bring in more developers to review the components and prototypes, and confirm that we’re heading in the right direction.
+- Schedule a working sessions to review each component together. Note anything in the code or component design that may be confusing; these observations could help shape a UX workshop and guide questions for developers. We could do this as part of our regular meetings.
 
 
 
