@@ -112,4 +112,10 @@ Perhaps we could build a custom theme with no additional dependencies, using our
 Having a few boilerplate starter projects (React / 11ty / .Net) adds a lot of maintenence requirments, and confuses new users who are not familier with those frameworks. If we focus on the HTML starter project, and make sure we properly comment where the reuasable sections are (header / footer) we shouldn't need to make boilerplates.
 
 
+---
+## 10/15/2026
+
+### After implementing the workshop changes, organize a session to validate our assumptions and assess how well Lite is organized and how easy it is for developers to use when building prototypes and websites.
+
+
 
