@@ -124,5 +124,9 @@ After implementing the workshop changes, organize a session to validate our assu
 - Bring in more developers to review the components and prototypes, and confirm that we’re heading in the right direction.
 - Schedule a working sessions to review each component together. Note anything in the code or component design that may be confusing; these observations could help shape a UX workshop and guide questions for developers. We could do this as part of our regular meetings.
 
+### Created project board
+
+https://github.com/orgs/Office-of-Digital-Services/projects/15/views/1
+
 
 
