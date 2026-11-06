@@ -5,9 +5,12 @@
 2. Ken Blodgett (DHCS) – ken.blodgett@dhcs.ca.gov
 * Senior UX designer, helped lead the current template implementation they recently did 
 
-3. Kurtis Kroon (Franchise Tax Board) – (no email given yet-from Lakey)
+3. Jia Yang (DHCS) - jia.yang@dhcs.ca.gov
+* Lead developer for the template implementation
 
-4. Jorden McDonald - jorden.mcdonald@state.ca.gov
+4. Kurtis Kroon (Franchise Tax Board) – (no email given yet-from Lakey)
+
+5. Jorden McDonald - jorden.mcdonald@state.ca.gov
 * Works in security section at CDT
 
 
